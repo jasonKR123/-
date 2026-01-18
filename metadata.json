@@ -1,0 +1,8 @@
+{
+  "name": "아우룸 (Aurum) - 황금빛 AI 비서",
+  "description": "우아하고 정직한 황금빛 AI 비서 아우룸과 함께하는 특별한 대화 경험.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
